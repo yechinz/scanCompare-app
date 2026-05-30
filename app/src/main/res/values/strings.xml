@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">扫码对比</string>
+    
+    <!-- 标签 -->
+    <string name="label_code_1">条码一</string>
+    <string name="label_code_2">条码二</string>
+    
+    <!-- 按钮文字 -->
+    <string name="btn_scan_code_1">扫描条码一</string>
+    <string name="btn_scan_code_2">扫描条码二</string>
+    <string name="btn_clear">清空</string>
+    
+    <!-- 提示文字 -->
+    <string name="hint_code_1">请扫描或输入条码一</string>
+    <string name="hint_code_2">请扫描或输入条码二</string>
+    
+    <!-- 结果文字 -->
+    <string name="result_match">匹配成功</string>
+    <string name="result_mismatch">不匹配</string>
+    <string name="result_waiting">等待输入</string>
+    
+    <!-- 扫描界面 -->
+    <string name="scan_tip">将条码放入框内自动扫描</string>
+    <string name="scan_cancel">取消</string>
+    <string name="scan_torch">手电筒</string>
+</resources>

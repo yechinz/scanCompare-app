@@ -1,0 +1,61 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+        android:width="48dp"
+        android:height="48dp"
+        android:viewportWidth="48"
+        android:viewportHeight="48">
+
+    <!-- 左上角 -->
+    <path
+            android:pathData="M6,14 L6,6 L14,6"
+            android:strokeWidth="2"
+            android:strokeColor="#E0E0E0"
+            android:fillColor="@android:color/transparent"
+            android:strokeLineCap="round" />
+
+    <!-- 右上角 -->
+    <path
+            android:pathData="M34,6 L42,6 L42,14"
+            android:strokeWidth="2"
+            android:strokeColor="#E0E0E0"
+            android:fillColor="@android:color/transparent"
+            android:strokeLineCap="round" />
+
+    <!-- 左下角 -->
+    <path
+            android:pathData="M6,34 L6,42 L14,42"
+            android:strokeWidth="2"
+            android:strokeColor="#E0E0E0"
+            android:fillColor="@android:color/transparent"
+            android:strokeLineCap="round" />
+
+    <!-- 右下角 -->
+    <path
+            android:pathData="M34,42 L42,42 L42,34"
+            android:strokeWidth="2"
+            android:strokeColor="#E0E0E0"
+            android:fillColor="@android:color/transparent"
+            android:strokeLineCap="round" />
+
+    <!-- 扫描线（中间横线） -->
+    <path
+            android:pathData="M14,24 L34,24"
+            android:strokeWidth="1.5"
+            android:strokeColor="#BDBDBD"
+            android:fillColor="@android:color/transparent"
+            android:strokeLineCap="round" />
+
+    <!-- 左侧竖条装饰 -->
+    <path
+            android:pathData="M18,14 L18,34"
+            android:strokeWidth="1"
+            android:strokeColor="#E0E0E0"
+            android:fillColor="@android:color/transparent" />
+
+    <!-- 右侧竖条装饰 -->
+    <path
+            android:pathData="M30,14 L30,34"
+            android:strokeWidth="1"
+            android:strokeColor="#E0E0E0"
+            android:fillColor="@android:color/transparent" />
+
+</vector>

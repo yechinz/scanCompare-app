@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 黑白灰色系 -->
+    <color name="primary">#1a1a1a</color>
+    <color name="primary_dark">#000000</color>
+    <color name="primary_light">#333333</color>
+    <color name="accent">#404040</color>
+
+    <!-- 背景色 -->
+    <color name="background">#f5f5f5</color>
+    <color name="surface">#ffffff</color>
+
+    <!-- 文字色 -->
+    <color name="text_primary">#1a1a1a</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_hint">#999999</color>
+
+    <!-- 状态色 -->
+    <color name="success">#22c55e</color>
+    <color name="error">#ef4444</color>
+
+    <!-- 边框 -->
+    <color name="border">#e5e5e5</color>
+</resources>

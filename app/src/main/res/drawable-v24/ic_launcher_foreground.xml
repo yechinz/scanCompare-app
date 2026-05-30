@@ -1,0 +1,56 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+        android:width="108dp"
+        android:height="108dp"
+        android:viewportWidth="108"
+        android:viewportHeight="108">
+
+    <!-- 左侧：条码竖线 -->
+    <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M30,30h4v48h-4z" />
+    <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M38,30h3v48h-3z" />
+    <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M45,30h5v48h-5z" />
+    <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M54,30h3v48h-3z" />
+    <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M61,30h4v48h-4z" />
+
+    <!-- 右侧：QR码定位角 -->
+    <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M68,28h14v2h-14z" />
+    <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M68,28h2v14h-2z" />
+    <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M80,28h2v14h-2z" />
+    <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M68,40h14v2h-14z" />
+
+    <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M68,48h14v2h-14z" />
+    <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M68,48h2v14h-2z" />
+    <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M80,48h2v14h-2z" />
+    <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M68,60h14v2h-14z" />
+
+    <!-- 对勾 -->
+    <path
+            android:fillColor="#22c55e"
+            android:pathData="M34,62l8,8l18,-20h4l-22,26l-12,-12z" />
+
+</vector>
